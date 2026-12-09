@@ -55,8 +55,7 @@ all its descendants at the end of the frame. Until then:
 - their components are disabled, so they are no longer drawn or simulated;
 - `FindEntityByName`, `FindEntityById`, `FindEntitiesWithTag` and
   `GetChildren` no longer return them;
-- their scripts get no more update, physics or UI callbacks, but their timers
-  and event subscriptions stay active.
+- their scripts get no more callbacks, timers or events.
 
 After `OnLateUpdate`, `OnDestroy()` is called on their scripts and the entities
 are removed. The timers and event subscriptions of those scripts are removed
