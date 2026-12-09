@@ -1,8 +1,8 @@
 # Scene Management
 
 Scene and editor functions are exposed as function pointers on
-`SPluginContext`. Scene operations take the host-owned `pCtx->pScene`; asset
-operations use `pCtx->pAssets`. Do not retain these borrowed handles beyond
+`SPluginContext`. Scene operations take the host-owned `pCtx->m_pScene`; asset
+operations use `pCtx->m_pAssets`. Do not retain these borrowed handles beyond
 the current callback.
 
 ## Save
@@ -10,7 +10,7 @@ the current callback.
 `pfnSceneSave` serializes the scene to the project path supplied by the host:
 
 ```cpp
-pCtx->pfnSceneSave(pCtx->pProjectPath, pCtx->pScene);
+pCtx->pfnSceneSave(pCtx->m_pProjectPath, pCtx->m_pScene);
 ```
 
 ## Spawn and delete entities
@@ -20,16 +20,16 @@ Spawn a registered asset by name. The function returns the new entity index or
 
 ```cpp
 const int entityIndex = pCtx->pfnSceneSpawn(
-    pCtx->pAssets, pCtx->pScene, "Cube");
+    pCtx->m_pAssets, pCtx->m_pScene, "Cube");
 if (entityIndex >= 0)
 {
-    pCtx->pfnEntitySetPosition(pCtx->pScene, entityIndex, 0.0f, 1.0f, 0.0f);
+    pCtx->pfnEntitySetPosition(pCtx->m_pScene, entityIndex, 0.0f, 1.0f, 0.0f);
 }
 ```
 
 ```cpp
 const int entityIndex = pCtx->pfnSceneSpawnEx(
-    pCtx->pAssets, pCtx->pScene, "Cube", 0.0f, 1.0f, 0.0f);
+    pCtx->m_pAssets, pCtx->m_pScene, "Cube", 0.0f, 1.0f, 0.0f);
 ```
 
 Delete an entity with `pfnSceneDelete`. Entity indices greater than the
@@ -37,7 +37,7 @@ deleted index can shift, so re-query selection and entity state after deletion;
 do not keep indices across scene mutations.
 
 ```cpp
-pCtx->pfnSceneDelete(pCtx->pScene, entityIndex);
+pCtx->pfnSceneDelete(pCtx->m_pScene, entityIndex);
 ```
 
 ## Selection
@@ -47,10 +47,10 @@ pCtx->pfnSceneDelete(pCtx->pScene, entityIndex);
 Use `pfnSceneSetSelected` to replace or add/toggle selection.
 
 ```cpp
-const int selectionCount = pCtx->pfnSceneGetSelectionCount(pCtx->pScene);
+const int selectionCount = pCtx->pfnSceneGetSelectionCount(pCtx->m_pScene);
 for (int i = 0; i < selectionCount; ++i)
 {
-    const int entityIndex = pCtx->pfnSceneGetSelectedAt(pCtx->pScene, i);
+    const int entityIndex = pCtx->pfnSceneGetSelectedAt(pCtx->m_pScene, i);
     (void)entityIndex;
 }
 ```
@@ -60,9 +60,9 @@ for (int i = 0; i < selectionCount; ++i)
 Group related scene mutations into a host undo command:
 
 ```cpp
-pCtx->pfnSceneBeginCommand(pCtx->pScene, "Move selected entity");
-pCtx->pfnEntitySetPosition(pCtx->pScene, entityIndex, 1.0f, 2.0f, 3.0f);
-pCtx->pfnSceneEndCommand(pCtx->pScene);
+pCtx->pfnSceneBeginCommand(pCtx->m_pScene, "Move selected entity");
+pCtx->pfnEntitySetPosition(pCtx->m_pScene, entityIndex, 1.0f, 2.0f, 3.0f);
+pCtx->pfnSceneEndCommand(pCtx->m_pScene);
 ```
 
 Call begin before the mutations and always pair it with end. Nested plugin
@@ -72,7 +72,7 @@ commands are ignored. The context also provides `pfnSceneUndo`,
 ## Assets and editor integration
 
 The asset helpers `pfnAssetGetCount`, `pfnAssetGetName`, `pfnAssetGetType`,
-and `pfnAssetExists` query assets through `pCtx->pAssets`.
+and `pfnAssetExists` query assets through `pCtx->m_pAssets`.
 `pfnEditorFocusEntity`, `pfnEditorSetStatusMessage`, and
 `pfnEditorOpenAsset` provide editor-level actions. Check that an asset exists
 before spawning it if the name may be unavailable.

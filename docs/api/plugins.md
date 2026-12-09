@@ -80,20 +80,20 @@ See [Plugin Lifecycle](lifecycle.md) for callback timing and cleanup details.
 
 `SPluginContext` supplies frame state and host functions for UI, entities,
 components, assets, scene operations, events, and editor integration. Pass the
-provided `pScene` and `pAssets` handles to API functions that require them.
+provided `m_pScene` and `m_pAssets` handles to API functions that require them.
 
 The context is host-owned and must not be retained after a callback returns.
-Use its current value on each callback. `deltaTime` is elapsed time in seconds;
-`entityCount` is the current entity count; `pSelected` may be null and should be
+Use its current value on each callback. `m_DeltaTime` is elapsed time in seconds;
+`m_EntityCount` is the current entity count; `m_pSelected` may be null and should be
 checked before dereferencing.
 
 ```cpp
 void OnUpdate(SPluginContext* pCtx)
 {
-    if (pCtx->pSelected != nullptr && *pCtx->pSelected >= 0)
+    if (pCtx->m_pSelected != nullptr && *pCtx->m_pSelected >= 0)
     {
-        const int selected = *pCtx->pSelected;
-        const char* pName = pCtx->pfnEntityGetName(pCtx->pScene, selected);
+        const int selected = *pCtx->m_pSelected;
+        const char* pName = pCtx->pfnEntityGetName(pCtx->m_pScene, selected);
         (void)pName;
     }
 }

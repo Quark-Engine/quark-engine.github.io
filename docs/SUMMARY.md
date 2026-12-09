@@ -6,3 +6,13 @@
   * [UI System](api/ui.md) — UI system
   * [Scene Management](api/scene.md) — Manage scene and create objects
   * [Entities and Components](api/entities.md) — Manage entities, components, and tags
+  * [Scene View Tools](api/scene-view.md) — Draw in the scene view and pick with the mouse
+* [Scripting SDK](sdk/scripting.md)
+  * [Entities](sdk/entities.md) — Transform, hierarchy, tags and other scripts
+  * [Input](sdk/input.md) — Keyboard, mouse, gamepads and input actions
+  * [Time and Timers](sdk/time.md) — Frame time, time scale and delayed calls
+  * [Scenes](sdk/scene.md) — Find, spawn and destroy entities, load scenes, persistent data
+  * [Physics](sdk/physics.md) — Raycasts, overlaps, rigidbodies and collision callbacks
+  * [Rendering](sdk/rendering.md) — Materials, lights and the camera
+  * [UI and Events](sdk/ui-events.md) — UI elements, UI callbacks and the event bus
+  * [Debug and Utilities](sdk/debug.md) — Logging, debug shapes, quitting and math

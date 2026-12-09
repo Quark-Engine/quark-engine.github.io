@@ -14,3 +14,16 @@ A modern 3D engine with a scene editor, component system, and full customization
 - [UI System](api/ui.md) — Plugin windows, widgets, menus, and editor UI regions
 - [Scene Management](api/scene.md) — Scene, selection, asset, and undo-command functions
 - [Entities and Components](api/entities.md) — Entity, hierarchy, component, and tag APIs
+- [Scene View Tools](api/scene-view.md) — Draw in the scene view and pick with the mouse
+
+## Scripting SDK
+
+- [Scripting SDK](sdk/scripting.md) — Write gameplay scripts with `IScript`, properties, and the script lifecycle
+- [Entities](sdk/entities.md) — Transform, hierarchy, tags, and access to other scripts
+- [Input](sdk/input.md) — Keyboard, mouse, gamepads, and input actions
+- [Time and Timers](sdk/time.md) — Frame time, time scale, and delayed calls
+- [Scenes](sdk/scene.md) — Spawning, destroying, scene loading, and persistent data
+- [Physics](sdk/physics.md) — Raycasts, overlaps, rigidbodies, and collision callbacks
+- [Rendering](sdk/rendering.md) — Materials, lights, and the camera
+- [UI and Events](sdk/ui-events.md) — UI elements and the event bus
+- [Debug and Utilities](sdk/debug.md) — Logging, debug shapes, and math helpers

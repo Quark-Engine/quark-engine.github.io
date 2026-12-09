@@ -204,13 +204,13 @@ renderer texture handle is exposed to plugins. Enumerate textures with
 `pfnUiImage` or `pfnUiImageButton`:
 
 ```cpp
-for (int index = 0; index < pCtx->pfnAssetGetTextureCount(pCtx->pAssets); ++index)
+for (int index = 0; index < pCtx->pfnAssetGetTextureCount(pCtx->m_pAssets); ++index)
 {
-    const char* pName = pCtx->pfnAssetGetTextureName(pCtx->pAssets, index);
+    const char* pName = pCtx->pfnAssetGetTextureName(pCtx->m_pAssets, index);
     if (pName != nullptr)
     {
         pCtx->pfnUiText(pName);
-        pCtx->pfnUiImage(pCtx->pAssets, index, 96.0f, 64.0f);
+        pCtx->pfnUiImage(pCtx->m_pAssets, index, 96.0f, 64.0f);
     }
 }
 ```

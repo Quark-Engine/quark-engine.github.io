@@ -42,13 +42,13 @@ static void OnLoad(SPluginContext* pCtx)
 ## `pfnOnUpdate`
 
 `pfnOnUpdate(SPluginContext* pCtx)` runs during the simulation update. Use
-`pCtx->deltaTime` for frame-rate-independent work and avoid blocking or doing
+`pCtx->m_DeltaTime` for frame-rate-independent work and avoid blocking or doing
 expensive work every frame.
 
 ```cpp
 static void OnUpdate(SPluginContext* pCtx)
 {
-    const float frameSeconds = pCtx->deltaTime;
+    const float frameSeconds = pCtx->m_DeltaTime;
     (void)frameSeconds;
 }
 ```
