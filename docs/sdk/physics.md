@@ -94,6 +94,10 @@ contact receive them.
 `SCollisionInfo` holds the other entity (`m_pOther`), the contact point, the
 normal pointing toward the receiving entity and the penetration depth.
 
+When one of the entities is destroyed, the contact simply ends: neither
+`OnCollisionExit` nor `OnTriggerExit` is called, and no physics callback
+reports the entity after `Scene::Destroy`.
+
 ```cpp
 void OnTriggerEnter(CScriptEntity* pOther) override
 {
