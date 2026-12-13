@@ -68,7 +68,7 @@ mode.
 ## Scene view toolbar
 
 A callback registered for `UI_SCENE` with `pfnRegisterUICallback` is drawn at
-the top of the scene window, next to the 2D button. It is the place for tool
+the top of the scene window, above the scene toolbar. It is the place for tool
 buttons and for checking mouse clicks with `pfnUiGetMouseButtonState`.
 
 ## Related docs
