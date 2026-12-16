@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -27,8 +27,8 @@
     <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="https://quark-engine.gitbook.io/quark-engine-docs/" target="_blank">Documentation</a></li>
-        <li><a href="https://github.com/valmme/QuarkEngine/actions" target="_blank">Download</a></li>
-        <li><a href="https://github.com/valmme/QuarkEngine" target="_blank">GitHub</a></li>
+        <li><a href="https://github.com/Quark-Engine/QuarkEngine/actions" target="_blank">Download</a></li>
+        <li><a href="https://github.com/Quark-Engine/QuarkEngine" target="_blank">GitHub</a></li>
     </ul>
 </nav>
 
@@ -38,9 +38,9 @@
     <p>Welcome to Quark Engine. Follow this guide to launch your first project in just a few minutes.</p>
 
     <h3>1. Download the Engine</h3>
-    <p>Go to GitHub Actions or releases and download the latest build for your OS (Windows or Linux).</p>
+    <p>Go to GitHub Actions or releases and download the latest build for your OS (Windows, Linux or macOS).</p>
 
-    <a href="https://github.com/valmme/QuarkEngine" class="btn" style="margin-bottom: 24px;">Download Latest Version</a>
+    <a href="https://github.com/Quark-Engine/QuarkEngine/releases" class="btn" style="margin-bottom: 24px;">Download Latest Version</a>
 
     <h3>2. System Requirements</h3>
     <div class="api-grid">
@@ -50,12 +50,12 @@
         </div>
         <div class="api-card">
             <h4>Compiler</h4>
-            <p>For plugin development you need MSVC (Visual Studio 2022) or GCC 11+.</p>
+            <p>Not required on Windows: the editor ships with a bundled MinGW toolchain for scripts and plugins. On Linux and macOS use GCC 11+ or Clang.</p>
         </div>
     </div>
 
     <h3>3. Creating a Project</h3>
-    <p>After launching <code>QuarkEditor.exe</code>, select “New Project”. The engine will generate a basic folder structure:</p>
+    <p>After launching <code>QuarkEngine.exe</code>, select “New Project”. The engine will generate a basic folder structure:</p>
 
     <pre><code>/MyProject
   /resources       <span class="sh-comment"> // Textures, models, sounds</span>

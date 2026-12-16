@@ -168,6 +168,18 @@ nav ul li a {
     transition:0.5s;
 }
 
+.preview-credits{
+    max-width:704px;
+    margin-top:28px;
+    font-size:12px;
+    line-height:1.5;
+    color:rgba(255,255,255,0.45);
+}
+
+.preview-credits a{
+    color:rgba(255,255,255,0.65);
+}
+
 .engine-preview img:hover{
     transform:rotateY(-10deg) rotateX(2deg) scale(1.02);
 }
