@@ -16,3 +16,4 @@
   * [Rendering](sdk/rendering.md) — Materials, lights and the camera
   * [UI and Events](sdk/ui-events.md) — UI elements, UI callbacks and the event bus
   * [Debug and Utilities](sdk/debug.md) — Logging, debug shapes, quitting and math
+  * [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets and 2D draw order

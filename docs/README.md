@@ -27,3 +27,4 @@ A modern 3D engine with a scene editor, component system, and full customization
 - [Rendering](sdk/rendering.md) — Materials, lights, and the camera
 - [UI and Events](sdk/ui-events.md) — UI elements and the event bus
 - [Debug and Utilities](sdk/debug.md) — Logging, debug shapes, and math helpers
+- [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets, and the 2D draw order
