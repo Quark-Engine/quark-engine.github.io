@@ -20,3 +20,5 @@
   * [Tilemaps](sdk/tilemaps.md) — Paint, rotate, flip and animate tiles
 * [Editor](editor/tilemaps.md)
   * [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles and animated tiles
+* [Engine Internals](engine/performance.md)
+  * [Performance](engine/performance.md) — Shader cache, lazy textures, tilemap chunks and undo history

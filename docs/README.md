@@ -34,3 +34,6 @@ A modern 3D engine with a scene editor, component system, and full customization
 
 - [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles, and animated tiles
 
+## Engine Internals
+
+- [Performance](engine/performance.md) — Shader cache, lazy textures, tilemap chunks, 2D sorting, and undo history
