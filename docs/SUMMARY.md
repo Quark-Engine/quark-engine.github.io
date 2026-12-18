@@ -18,3 +18,5 @@
   * [Debug and Utilities](sdk/debug.md) — Logging, debug shapes, quitting and math
   * [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets and 2D draw order
   * [Tilemaps](sdk/tilemaps.md) — Paint, rotate, flip and animate tiles
+* [Editor](editor/tilemaps.md)
+  * [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles and animated tiles
