@@ -19,8 +19,10 @@
   * [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets and 2D draw order
   * [Tilemaps](sdk/tilemaps.md) — Paint, rotate, flip and animate tiles
   * [Animation](sdk/animation.md) — Animator parameters, clips and transitions
+  * [Console](sdk/console.md) — In-game console, commands and variables
 * [Editor](editor/tilemaps.md)
   * [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles and animated tiles
   * [Animator](editor/animator.md) — Clips from sprite sheets, parameters, transitions and preview
+  * [Console](editor/console.md) — Log filters, message sources and selection
 * [Engine Internals](engine/performance.md)
   * [Performance](engine/performance.md) — Shader cache, lazy textures, tilemap chunks and undo history

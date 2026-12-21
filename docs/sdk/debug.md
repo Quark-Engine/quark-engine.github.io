@@ -8,7 +8,10 @@ Debug::LogWarning("Health below zero, clamping");
 Debug::LogError("Prefab not found: " + m_Prefab.m_Path);
 ```
 
-Messages appear in the engine console with their severity.
+Messages appear in the editor's [Console](../editor/console.md) with their
+severity, the file and line of the call, and the entity, script and callback
+they came from. In a built game they also appear in the in-game
+[Console](console.md).
 
 ## Debug shapes
 

@@ -30,11 +30,13 @@ A modern 3D engine with a scene editor, component system, and full customization
 - [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets, and the 2D draw order
 - [Tilemaps](sdk/tilemaps.md) — Painting, rotating, flipping, and animating tiles from scripts
 - [Animation](sdk/animation.md) — Driving the Animator from scripts: parameters, clips, and transitions
+- [Console](sdk/console.md) — The in-game console, custom commands, and console variables
 
 ## Editor
 
 - [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles, and animated tiles
 - [Animator](editor/animator.md) — Clips from sprite sheets, parameters, transitions, and the Scene view preview
+- [Console](editor/console.md) — Log filters, message sources, and selecting messages
 
 ## Engine Internals
 
