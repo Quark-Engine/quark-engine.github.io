@@ -33,6 +33,7 @@ A modern 3D engine with a scene editor, component system, and full customization
 - [Debug and Utilities](sdk/debug.md) — Logging, debug shapes, text in the world, and script errors
 - [Dear ImGui](sdk/imgui.md) — Debug windows drawn by scripts
 - [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets, and the 2D draw order
+- [Particles](sdk/particles.md) — Playing effects and changing color, size, and speed over lifetime
 - [Tilemaps](sdk/tilemaps.md) — Painting, rotating, flipping, and animating tiles from scripts
 - [Animation](sdk/animation.md) — Driving the Animator from scripts: parameters, states, layers, and events
 - [Console](sdk/console.md) — The in-game console, custom commands, and console variables
@@ -41,6 +42,7 @@ A modern 3D engine with a scene editor, component system, and full customization
 ## Editor
 
 - [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles, and animated tiles
+- [Particles](editor/particles.md) — Preview without Play and curves over lifetime
 - [Animator](editor/animator.md) — Animation clips, controllers, states, transitions, and layers
 - [Console](editor/console.md) — Log filters, message sources, and script errors
 

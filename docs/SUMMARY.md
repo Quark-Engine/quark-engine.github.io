@@ -13,7 +13,7 @@
   * [Time and Timers](sdk/time.md) — Frame time, time scale and delayed calls
   * [Scenes](sdk/scene.md) — Find, spawn and destroy entities, load scenes, persistent data
   * [Physics](sdk/physics.md) — Raycasts, overlaps, rigidbodies and collision callbacks
-  * [Rendering](sdk/rendering.md) — Materials, lights and the camera
+  * [Rendering](sdk/rendering.md) — Materials, lights, the camera, post-processing and fog
   * [UI](sdk/ui-events.md) — UI elements and UI callbacks
   * [Signals and Events](sdk/signals.md) — Signals, typed events and the event bus
   * [Tweens](sdk/tweens.md) — Animations from code
@@ -22,12 +22,14 @@
   * [Debug and Utilities](sdk/debug.md) — Logging, debug shapes, text in the world and script errors
   * [Dear ImGui](sdk/imgui.md) — Debug windows in the game
   * [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets and 2D draw order
+  * [Particles](sdk/particles.md) — Play effects, change color, size and speed over lifetime
   * [Tilemaps](sdk/tilemaps.md) — Paint, rotate, flip and animate tiles
   * [Animation](sdk/animation.md) — Animator parameters, states, layers and events
   * [Console](sdk/console.md) — In-game console, commands and variables
   * [Recipes](sdk/recipes.md) — Ready scripts for common tasks
 * [Editor](editor/tilemaps.md)
   * [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles and animated tiles
+  * [Particles](editor/particles.md) — Preview without Play and curves over lifetime
   * [Animator](editor/animator.md) — Clips, controllers, states, transitions and layers
   * [Console](editor/console.md) — Log filters, message sources and script errors
 * [Engine Internals](engine/performance.md)
