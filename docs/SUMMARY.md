@@ -29,6 +29,7 @@
   * [Console](sdk/console.md) — In-game console, commands and variables
   * [Recipes](sdk/recipes.md) — Ready scripts for common tasks
 * [Editor](editor/tilemaps.md)
+  * [Project Templates](editor/templates.md) — Sample projects and your own templates
   * [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles and animated tiles
   * [UI Controls](editor/ui.md) — Input fields, dropdowns and gamepad navigation
   * [Localization](editor/localization.md) — Texts of the game in several languages

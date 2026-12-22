@@ -42,6 +42,7 @@ A modern 3D engine with a scene editor, component system, and full customization
 
 ## Editor
 
+- [Project Templates](editor/templates.md) — Sample projects and how to add your own templates
 - [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles, and animated tiles
 - [UI Controls](editor/ui.md) — Input fields, dropdowns, and gamepad navigation
 - [Localization](editor/localization.md) — Texts of the game in several languages
