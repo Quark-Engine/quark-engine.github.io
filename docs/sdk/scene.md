@@ -98,6 +98,57 @@ current frame. Scripts of the old scene receive `OnDestroy()`. Entities marked
 with `DontDestroyOnLoad`, such as a game manager or music player, are carried
 over.
 
+### Loading without a pause
+
+`LoadScene` stops the game until the scene is ready. `LoadSceneAsync` reads the
+file on another thread and prepares the entities in small parts over several
+frames, so the game keeps running and can show progress:
+
+```cpp
+CCoroutine LoadLevel()
+{
+    const SSceneLoadOperation load = SceneManager::LoadSceneAsync("scenes/level2.json");
+    while (!load.IsDone())
+    {
+        UI::SetProgress("LoadingBar", load.GetProgress());
+        co_await WaitForNextFrame();
+    }
+}
+```
+
+| Function of the operation | Description |
+|---|---|
+| `GetProgress()` | From `0` to `1` |
+| `GetState()` | `LOADING`, `READY`, `DONE`, `FAILED`, or `NONE` when the file was not found |
+| `IsDone()` | Whether the load ended, also with an error |
+| `SetActivationAllowed(allowed)` | `false` holds the prepared scene in the `READY` state until you allow it, for example for "Press any key" |
+
+The scripts of the old scene are destroyed when the new one starts. To do
+something after that, run the coroutine in a script marked with
+`DontDestroyOnLoad`. A model used for the first time is still loaded in one
+piece, so a very large one can cause a short pause.
+
+### Several scenes at once
+
+An additive scene is added to the running one. Use it for rooms of a big level
+or for a menu that several levels share.
+
+```cpp
+SceneManager::LoadSceneAdditive("scenes/room2.json");
+SceneManager::UnloadScene("scenes/room1.json");
+```
+
+| Function | Description |
+|---|---|
+| `LoadSceneAdditive(path)` | Adds a scene at the end of the frame |
+| `LoadSceneAsync(path, ESceneLoadMode::ADDITIVE)` | The same without a pause |
+| `UnloadScene(path)` | Destroys the entities that came from that scene |
+| `GetLoadedScenes()` | Paths of the loaded scenes, the active one first |
+
+Entities created by scripts do not belong to an added scene and stay after
+`UnloadScene`, unless they are children of its entities. `LoadScene` removes the
+active scene and all added ones.
+
 Every `.json` file in the project folder except the project file is listed as
 a scene, with paths relative to the project.
 
@@ -118,8 +169,8 @@ const int score = SceneManager::GetInt("Score", 0);
 | `SetString/SetInt/SetFloat/SetBool(key, value)` | Store a value |
 | `GetString/GetInt/GetFloat/GetBool(key, default)` | Read a value, or `default` when missing |
 | `HasKey(key)` | Whether the key holds a value of any type |
-| `RemoveKey(key)` | Removes the key from all types |
-| `ClearPersistentData()` | Removes everything |
+| `DeleteKey(key)` | Removes the key from all types |
+| `DeleteAllKeys()` | Removes everything |
 
 The data lives in memory for the current play session: it survives
 `LoadScene`, is cleared when play mode starts or stops, and is not written to

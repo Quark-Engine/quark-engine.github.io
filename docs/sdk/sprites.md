@@ -5,7 +5,7 @@ without one are ignored and getters return defaults.
 
 ```cpp
 SpriteRenderer::SetSprite(m_Entity, "player.png", 2);
-SpriteRenderer::SetFlipX(m_Entity, velocity.x < 0.0f);
+SpriteRenderer::SetFlippedX(m_Entity, velocity.x < 0.0f);
 SpriteRenderer::SetColor(m_Entity, { 255, 255, 255, 128 });
 ```
 

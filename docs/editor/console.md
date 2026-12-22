@@ -42,5 +42,29 @@ Below the list, the selected message is shown in full, followed by:
 - a button with the entity name, which selects the entity in the Hierarchy;
 - a `File.cpp:line` link, which opens the file in the code editor.
 
+## Errors in scripts
+
+When scripts do not compile, the console has one message for every error and
+warning, with the file and line. Double-click it to open that line.
+
+An exception or a crash in a script shows the functions that led to it, the
+last one first:
+
+```
+Access violation writing address 0x0 (null pointer) in OnUpdate
+  at Inventory::Add(int) (scripts/Inventory.cpp:42)
+  at Player::OnUpdate(float) (scripts/Player.cpp:18)
+The script is disabled until Play mode restarts.
+```
+
+Select the message and click a line of the stack to open it in the code editor.
+Messages of `Debug::LogError` have a stack too.
+
+After a crash the script is turned off until the next Play, because its data may
+be damaged. The other scripts keep running.
+
+Stacks are available in the editor on Windows and Linux. On macOS the message
+has no stack.
+
 The in-game console and the commands scripts add to it are described in
 [Console](../sdk/console.md).

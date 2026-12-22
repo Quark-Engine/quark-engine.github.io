@@ -1,4 +1,4 @@
-# UI and Events
+# UI
 
 ## UI elements
 
@@ -45,39 +45,6 @@ void OnUIEvent(const std::string& eventName, const std::string& actionName) over
 }
 ```
 
-## EventBus
+## Events between scripts
 
-`EventBus` sends named events between scripts that do not know about each
-other. An event carries an optional text payload.
-
-```cpp
-class ScoreDisplay : public IScript
-{
-public:
-    void OnStart() override
-    {
-        EventBus::Subscribe("ScoreChanged", [this](const std::string& payload)
-        {
-            UI::SetText(m_Entity, "Score: " + payload);
-        });
-    }
-};
-```
-
-Any other script can then send the event:
-
-```cpp
-EventBus::Emit("ScoreChanged", std::to_string(m_Score));
-```
-
-| Function | Description |
-|---|---|
-| `Subscribe(name, callback)` | Calls `callback(payload)` for every emitted event; returns an id |
-| `Unsubscribe(id)` | Removes a subscription |
-| `Emit(name, payload)` | Calls the subscribers immediately, in subscription order |
-| `Clear()` | Removes all subscriptions of all scripts |
-
-A subscription made by a script belongs to it and is removed when the script is
-destroyed, so capturing `this` is safe. Subscribers may subscribe or unsubscribe
-from inside a callback; a subscriber removed during `Emit` is not called. All
-subscriptions are removed when play mode starts or stops.
+Signals and the event bus are described in [Signals and Events](signals.md).

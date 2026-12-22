@@ -30,14 +30,44 @@ void OnUpdate(float deltaTime) override
 |---|---|
 | `DrawLine(start, end, color, duration)` | green |
 | `DrawRay(origin, direction, color, duration)`; the length of `direction` is the length of the line | red |
+| `DrawArrow(origin, direction, color, duration)` | red |
+| `DrawPoint(position, size, color, duration)` | yellow |
 | `DrawWireBox(center, size, color, duration)`; `size` is the full size | yellow |
+| `DrawRotatedWireBox(center, size, rotation, color, duration)`; `rotation` is in degrees | yellow |
 | `DrawWireSphere(center, radius, color, duration)` | sky blue |
+| `DrawWireCircle(center, radius, normal, color, duration)` | yellow |
+| `DrawWireCapsule(start, end, radius, color, duration)` | sky blue |
+| `DrawText(position, text, color, fontSize, duration)` | white |
+
+`DrawText` writes at a point of the world. The text faces the camera, keeps its
+size in pixels and is drawn over everything:
+
+```cpp
+Debug::DrawText(m_Entity->GetWorldPosition() + Vec3{ 0.0f, 2.0f, 0.0f }, "HP " + std::to_string(m_Health));
+```
 
 `duration` is in seconds of unscaled time. With the default `0`, the shape is
 shown until it has been drawn once, so calling the function every frame keeps
 it visible. A positive duration keeps the shape without further calls. Up to
-8192 shapes are kept at a time, and all of them are removed when play mode
-stops.
+32768 shapes and 1024 texts are kept at a time, and all of them are removed when
+play mode stops.
+
+## Errors in scripts
+
+A script error does not close the editor:
+
+- **Exception.** The console shows its text and the place it came from. The
+  script keeps running.
+- **Crash**, such as a null pointer or endless recursion. The console shows the
+  reason and the stack, and the script is turned off until the next Play. The
+  rest of the game continues.
+
+A wrong call does nothing, and the console says why, once per Play: `AudioSource::Play: the
+entity is null; the call was ignored`, or `'Door' has no Animator component; the
+call was ignored`.
+
+How to read the stack is described in
+[Console in the Editor](../editor/console.md#errors-in-scripts).
 
 ## Quitting
 
@@ -46,13 +76,4 @@ editor it stops play mode.
 
 ## Math
 
-| Member | Description |
-|---|---|
-| `Math::Pi`, `Math::Deg2Rad`, `Math::Rad2Deg` | Constants |
-| `Clamp(value, min, max)` | Limits a value to a range |
-| `Lerp(a, b, t)` | Linear interpolation of floats or `Vec3`; `t` is not clamped |
-| `Distance(a, b)`, `DistanceSquared(a, b)` | Distance between points |
-| `Dot(a, b)`, `Cross(a, b)`, `Normalize(v)` | Vector operations |
-
-`Vec3`, `Vec2`, `Color` and the color constants such as `RED` come from
-QuarkCore and are available in every script.
+See [Math and Random](math.md).

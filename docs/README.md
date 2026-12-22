@@ -25,18 +25,24 @@ A modern 3D engine with a scene editor, component system, and full customization
 - [Scenes](sdk/scene.md) — Spawning, destroying, scene loading, and persistent data
 - [Physics](sdk/physics.md) — Raycasts, overlaps, rigidbodies, and collision callbacks
 - [Rendering](sdk/rendering.md) — Materials, lights, and the camera
-- [UI and Events](sdk/ui-events.md) — UI elements and the event bus
-- [Debug and Utilities](sdk/debug.md) — Logging, debug shapes, and math helpers
+- [UI](sdk/ui-events.md) — UI elements and their callbacks
+- [Signals and Events](sdk/signals.md) — Telling other scripts that something happened
+- [Tweens](sdk/tweens.md) — Smooth movement, fades, and other animations from code
+- [Math and Random](sdk/math.md) — Interpolation, rotations, noise, and random numbers with a seed
+- [Screen and Cursor](sdk/screen.md) — Resolution, window mode, and the mouse cursor
+- [Debug and Utilities](sdk/debug.md) — Logging, debug shapes, text in the world, and script errors
+- [Dear ImGui](sdk/imgui.md) — Debug windows drawn by scripts
 - [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets, and the 2D draw order
 - [Tilemaps](sdk/tilemaps.md) — Painting, rotating, flipping, and animating tiles from scripts
-- [Animation](sdk/animation.md) — Driving the Animator from scripts: parameters, clips, and transitions
+- [Animation](sdk/animation.md) — Driving the Animator from scripts: parameters, states, layers, and events
 - [Console](sdk/console.md) — The in-game console, custom commands, and console variables
+- [Recipes](sdk/recipes.md) — Ready scripts: movement, shooting, menus, loading screen, saving
 
 ## Editor
 
 - [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles, and animated tiles
-- [Animator](editor/animator.md) — Clips from sprite sheets, parameters, transitions, and the Scene view preview
-- [Console](editor/console.md) — Log filters, message sources, and selecting messages
+- [Animator](editor/animator.md) — Animation clips, controllers, states, transitions, and layers
+- [Console](editor/console.md) — Log filters, message sources, and script errors
 
 ## Engine Internals
 
