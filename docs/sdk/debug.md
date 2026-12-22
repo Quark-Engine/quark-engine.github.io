@@ -52,6 +52,32 @@ it visible. A positive duration keeps the shape without further calls. Up to
 32768 shapes and 1024 texts are kept at a time, and all of them are removed when
 play mode stops.
 
+## Profiler samples
+
+The [Profiler](../editor/profiler.md) measures every script callback. Add samples
+to measure its parts:
+
+```cpp
+void OnUpdate(float deltaTime) override
+{
+    Profiler::BeginSample("Find target");
+    FindTarget();
+    Profiler::EndSample();
+
+    for (CScriptEntity* pEnemy : m_vEnemies)
+    {
+        const SProfilerSample sample("Update enemy");
+        UpdateEnemy(pEnemy);
+    }
+}
+```
+
+`SProfilerSample` ends at the end of its block, also after `return`. Samples can
+be nested. A sample that was not ended ends together with the callback.
+
+Use fixed names, without numbers that change every frame. Samples do nothing in a
+built game and on threads other than the main one.
+
 ## Errors in scripts
 
 A script error does not close the editor:
