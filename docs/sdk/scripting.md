@@ -103,8 +103,7 @@ step. Disabled scripts receive no callbacks after `OnCreate()`.
 
 ## Properties
 
-Fields listed in `QUARK_PROPERTIES` can be edited in the inspector and are
-saved in the scene:
+Public fields can be edited in the inspector and are saved in the scene:
 
 ```cpp
 class Door : public IScript
@@ -128,11 +127,14 @@ Two things are needed for a field to work:
 - The inspector finds fields by reading the class's header file. Declare the
   class in a `.h` or `.hpp` file, with the fields as public members. A default
   value written in the declaration becomes the default in the inspector.
-- `QUARK_PROPERTIES` generates the functions through which the engine passes
-  the saved values to the script before `OnCreate()`. A field shown in the
-  inspector but missing from `QUARK_PROPERTIES` may not receive its value; when
-  play mode starts the console warns about it, for example
-  `Field 'm_Speed' of 'Player' is not listed in QUARK_PROPERTIES`.
+- Register the class with `REGISTER_SCRIPT` in a `.cpp` file and keep it outside
+  namespaces. The engine then passes the saved values to the script before
+  `OnCreate()`.
+
+`QUARK_PROPERTIES` is optional for public fields. If a value cannot be passed to
+a field that is not listed there, the console warns about it when play mode
+starts, for example `Field 'm_Speed' of 'Player' is not listed in
+QUARK_PROPERTIES`.
 
 `SEntityRef` stores an entity id; resolve it with `Scene::FindEntityById`.
 `SAssetRef` stores an asset path, for example a prefab for

@@ -9,7 +9,7 @@ A modern 3D engine with a scene editor, component system, and full customization
 
 ## Contents
 
-- [Plugin API](api/plugins.md) — Build plugins with `SPlugin`, `SPluginContext`, and `GetPlugin()`
+- [Plugin API](api/plugins.md) — Building a plugin, the example, API versions, and loading errors
 - [Plugin lifecycle](api/lifecycle.md) — Lifecycle callbacks, events, and unload behavior
 - [UI System](api/ui.md) — Plugin windows, widgets, menus, and editor UI regions
 - [Scene Management](api/scene.md) — Scene, selection, asset, and undo-command functions
@@ -46,7 +46,7 @@ A modern 3D engine with a scene editor, component system, and full customization
 - [Project Templates](editor/templates.md) — Sample projects and how to add your own templates
 - [Hierarchy](editor/hierarchy.md) — Searching by name, tag, and component
 - [Inspector](editor/inspector.md) — Copying, pasting, and resetting components
-- [Assets](editor/assets.md) — Moving and renaming assets, finding where they are used
+- [Assets](editor/assets.md) — Searching, previews, moving and renaming, finding where assets are used
 - [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles, and animated tiles
 - [UI Controls](editor/ui.md) — Input fields, dropdowns, and gamepad navigation
 - [Localization](editor/localization.md) — Texts of the game in several languages

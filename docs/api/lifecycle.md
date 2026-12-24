@@ -5,14 +5,16 @@ This page describes the lifecycle callbacks and event subscriptions exposed by
 
 ## Load and unload
 
-The host loads the dynamic library, resolves `GetPlugin()`, obtains its
-`SPlugin` descriptor, and calls `pfnOnLoad` when a context is available.
+The host loads the dynamic library, checks its
+[API version](plugins.md#api-version), obtains its `SPlugin` descriptor from
+`GetPlugin()`, and calls `pfnOnLoad` when a context is available.
 `pfnOnUpdate` and `pfnOnDrawUI` are then called during their respective host
 passes. When a plugin is disabled or unloaded, the host calls `pfnOnUnload`
 before unloading the library.
 
 ```text
 Load library
+→ GetPluginApiVersion()
 → GetPlugin()
 → pfnOnLoad(SPluginContext*)
 → pfnOnUpdate(SPluginContext*) during simulation

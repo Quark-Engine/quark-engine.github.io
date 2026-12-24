@@ -33,7 +33,7 @@
   * [Project Templates](editor/templates.md) — Sample projects and your own templates
   * [Hierarchy](editor/hierarchy.md) — Search by name, tag and component
   * [Inspector](editor/inspector.md) — Copy, paste and reset components
-  * [Assets](editor/assets.md) — Move, rename and find where an asset is used
+  * [Assets](editor/assets.md) — Search, previews, moving and renaming
   * [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles and animated tiles
   * [UI Controls](editor/ui.md) — Input fields, dropdowns and gamepad navigation
   * [Localization](editor/localization.md) — Texts of the game in several languages
