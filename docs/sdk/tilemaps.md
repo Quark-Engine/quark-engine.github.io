@@ -94,6 +94,7 @@ single number picks the `frameCount` form.
 | `GetRuleTile(pEntity, cell)` | Rule Tile index, or `-1` for an empty cell or a plain tile |
 | `FindRuleTile(pEntity, name)` | Rule Tile index by name, or `-1` |
 | `GetTileCount(pEntity)` | Number of painted cells |
+| `GetCellBounds(pEntity, outMin, outSize)` | Smallest rectangle with every painted cell; `false` when there are none |
 
 ## Coordinates
 

@@ -36,6 +36,7 @@ A modern 3D engine with a scene editor, component system, and full customization
 - [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets, and the 2D draw order
 - [Particles](sdk/particles.md) — Playing effects and changing color, size, and speed over lifetime
 - [Tilemaps](sdk/tilemaps.md) — Painting, rotating, flipping, and animating tiles from scripts
+- [Pathfinding](sdk/pathfinding.md) — Shortest paths over a Tilemap or a grid
 - [Animation](sdk/animation.md) — Driving the Animator from scripts: parameters, states, layers, and events
 - [Console](sdk/console.md) — The in-game console, custom commands, and console variables
 - [Recipes](sdk/recipes.md) — Ready scripts: movement, shooting, menus, loading screen, saving
@@ -43,6 +44,9 @@ A modern 3D engine with a scene editor, component system, and full customization
 ## Editor
 
 - [Project Templates](editor/templates.md) — Sample projects and how to add your own templates
+- [Hierarchy](editor/hierarchy.md) — Searching by name, tag, and component
+- [Inspector](editor/inspector.md) — Copying, pasting, and resetting components
+- [Assets](editor/assets.md) — Moving and renaming assets, finding where they are used
 - [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles, and animated tiles
 - [UI Controls](editor/ui.md) — Input fields, dropdowns, and gamepad navigation
 - [Localization](editor/localization.md) — Texts of the game in several languages

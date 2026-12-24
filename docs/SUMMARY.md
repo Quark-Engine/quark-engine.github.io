@@ -25,11 +25,15 @@
   * [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets and 2D draw order
   * [Particles](sdk/particles.md) — Play effects, change color, size and speed over lifetime
   * [Tilemaps](sdk/tilemaps.md) — Paint, rotate, flip and animate tiles
+  * [Pathfinding](sdk/pathfinding.md) — Shortest paths over a Tilemap or a grid
   * [Animation](sdk/animation.md) — Animator parameters, states, layers and events
   * [Console](sdk/console.md) — In-game console, commands and variables
   * [Recipes](sdk/recipes.md) — Ready scripts for common tasks
 * [Editor](editor/tilemaps.md)
   * [Project Templates](editor/templates.md) — Sample projects and your own templates
+  * [Hierarchy](editor/hierarchy.md) — Search by name, tag and component
+  * [Inspector](editor/inspector.md) — Copy, paste and reset components
+  * [Assets](editor/assets.md) — Move, rename and find where an asset is used
   * [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles and animated tiles
   * [UI Controls](editor/ui.md) — Input fields, dropdowns and gamepad navigation
   * [Localization](editor/localization.md) — Texts of the game in several languages

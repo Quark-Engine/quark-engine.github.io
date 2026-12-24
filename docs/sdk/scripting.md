@@ -154,6 +154,7 @@ Scripts talk to the engine through static classes:
 | `CSignal`, `EventBus` | Events between scripts | [Signals and Events](signals.md) |
 | `Tween` | Smooth changes over time | [Tweens](tweens.md) |
 | `Math`, `Random`, `CRandomStream` | Math, noise, random numbers | [Math and Random](math.md) |
+| `Pathfinding`, `CPathGrid` | Shortest paths over a Tilemap or a grid | [Pathfinding](pathfinding.md) |
 | `Screen` | Resolution and window mode | [Screen and Cursor](screen.md) |
 | `Debug`, `Application` | Logging, debug shapes, quitting | [Debug and Utilities](debug.md) |
 

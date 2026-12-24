@@ -29,11 +29,20 @@ and the list of clips. Properties are on the left, keys are on the right.
 |---|---|
 | Add a property | **Add Property** |
 | Add a key | Double-click the row, **Add Key** in the menu, or `K` for all properties |
+| Change the current time | Drag the blue line, or click the ruler |
 | Move keys | Drag them; drag a box to select several |
+| Select all keys | `Ctrl` + `A` |
+| Copy, cut, paste keys | `Ctrl` + `C`, `Ctrl` + `X`, `Ctrl` + `V` |
 | Delete keys | `Delete` |
 | Previous or next frame | `,` and `.` |
 | Previous or next key | `Alt` + `,` and `Alt` + `.` |
 | Zoom the timeline | Mouse wheel |
+| Scroll the timeline | `Shift` + mouse wheel, or drag with the middle mouse button |
+
+`Ctrl` + `V` puts the keys at the blue line, **Paste** in the menu puts them
+where you clicked. The distance between the keys stays the same. Keys can be
+pasted into another clip; properties it does not have are added. An event is
+copied the same way when it is selected.
 
 **Record** writes a key every time you change the entity in the Inspector or
 with the gizmo. While you record or preview, the entity shows the animation; its

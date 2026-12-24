@@ -232,6 +232,62 @@ void Load()
 For values that only need to survive a scene change, use
 [`SceneManager`](scene.md) instead.
 
+## Enemy that follows the player
+
+The level has a Tilemap named `Walls`, and the player is on another layer than
+the crates and trees:
+
+```cpp
+class CEnemyChase : public IScript
+{
+public:
+    float m_Speed = 3.0f;
+    float m_RepathInterval = 0.5f;
+
+    QUARK_PROPERTIES(QUARK_FIELD(m_Speed), QUARK_FIELD(m_RepathInterval))
+
+    void OnStart() override
+    {
+        m_pWalls = Scene::FindEntityByName("Walls");
+        m_pPlayer = Scene::FindEntityByName("Player");
+        m_Grid = Pathfinding::BuildGrid(m_pWalls);
+        Pathfinding::BlockColliders(m_Grid, m_pWalls, LayerMask::GetMask({ "Default" }));
+    }
+
+    void OnUpdate(float deltaTime) override
+    {
+        m_RepathTime -= deltaTime;
+        if (m_RepathTime <= 0.0f)
+        {
+            m_RepathTime = m_RepathInterval;
+            m_vPath = Pathfinding::FindPath(m_Grid, m_pWalls, m_Entity->GetWorldPosition(),
+                                            m_pPlayer->GetWorldPosition());
+            m_NextPoint = 0;
+        }
+        if (m_NextPoint >= m_vPath.size())
+        {
+            return;
+        }
+        SScriptTransform transform = m_Entity->GetTransform();
+        transform.position = Math::MoveTowards(transform.position, m_vPath[m_NextPoint], m_Speed * deltaTime);
+        if (Math::Distance(transform.position, m_vPath[m_NextPoint]) < 0.01f)
+        {
+            ++m_NextPoint;
+        }
+    }
+
+private:
+    CScriptEntity* m_pWalls = nullptr;
+    CScriptEntity* m_pPlayer = nullptr;
+    CPathGrid m_Grid;
+    std::vector<Vec3> m_vPath;
+    size_t m_NextPoint = 0;
+    float m_RepathTime = 0.0f;
+};
+```
+
+See [Pathfinding](pathfinding.md) for the other options of the grid.
+
 ## Waves of enemies
 
 ```cpp
