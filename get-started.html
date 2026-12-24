@@ -2,75 +2,83 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Getting Started | Quark Engine</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get started | Quark Engine</title>
+<meta name="description" content="Download Quark Engine, create a project, run the sample game and write the first script.">
+<meta property="og:title" content="Get started | Quark Engine">
+<meta property="og:description" content="Download Quark Engine, create a project, run the sample game and write the first script.">
+<meta property="og:image" content="https://quark-engine.github.io/images/editor.png">
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<div class="background-cubes">
-    <div class="cube" style="left:10%;animation-delay:0s"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:30%;animation-delay:5s"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:60%;animation-delay:10s"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:80%;animation-delay:15s"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:45%;animation-delay:3s;--sz:35px"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:90%;animation-delay:18s;--sz:30px"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-</div>
-
-<nav>
-    <div class="logo-wrap">
-        <div class="logo">QUARK</div>
+<header class="sky">
+    <div class="wrap">
+        <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="30" height="30">Quark Engine</a>
+        <nav>
+            <a href="get-started.html" aria-current="page">Get started</a>
+            <a href="https://quark-engine.gitbook.io/quark-engine-docs/">Documentation</a>
+            <a href="index.html#builds">Download</a>
+            <a href="https://github.com/Quark-Engine/QuarkEngine">GitHub</a>
+        </nav>
     </div>
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="https://quark-engine.gitbook.io/quark-engine-docs/" target="_blank">Documentation</a></li>
-        <li><a href="https://github.com/Quark-Engine/QuarkEngine/actions" target="_blank">Download</a></li>
-        <li><a href="https://github.com/Quark-Engine/QuarkEngine" target="_blank">GitHub</a></li>
-    </ul>
-</nav>
-
-<main class="docs">
-    <h2>Getting Started</h2>
-    
-    <p>Welcome to Quark Engine. Follow this guide to launch your first project in just a few minutes.</p>
-
-    <h3>1. Download the Engine</h3>
-    <p>Go to GitHub Actions or releases and download the latest build for your OS (Windows, Linux or macOS).</p>
-
-    <a href="https://github.com/Quark-Engine/QuarkEngine/releases" class="btn" style="margin-bottom: 24px;">Download Latest Version</a>
-
-    <h3>2. System Requirements</h3>
-    <div class="api-grid">
-        <div class="api-card">
-            <h4>Graphics Card</h4>
-            <p>OpenGL 3.3 support or higher (NVIDIA GTX 550 / AMD RX 560+).</p>
-        </div>
-        <div class="api-card">
-            <h4>Compiler</h4>
-            <p>Not required on Windows: the editor ships with a bundled MinGW toolchain for scripts and plugins. On Linux and macOS use GCC 11+ or Clang.</p>
-        </div>
+</header>
+<main>
+<section class="band sky">
+    <div class="wrap guide">
+        <h1>Get started</h1>
+        <p class="lead">From the download to a running game in a few minutes.</p>
     </div>
+</section>
+<section class="band">
+    <ol class="wrap guide steps">
+        <li>
+            <h2>Download the engine</h2>
+            <p>Get the archive for your system, unpack it into any folder and run <code>QuarkEngine</code>.</p>
+            <div class="actions"><a class="btn primary" href="index.html#builds">Download</a></div>
+            <p>You need a graphics card with Direct3D 11, Vulkan or OpenGL 3.3. The Windows build includes a C++ compiler; on Linux and macOS install GCC 11 or newer, or Clang.</p>
+        </li>
+        <li>
+            <h2>Create a project</h2>
+            <p>Press <strong>+ Create Project</strong> in the hub, choose a template and enter a name. <strong>2D Platformer</strong> and <strong>2D Top-Down</strong> are small finished games; <strong>Empty 3D</strong> and <strong>Empty 2D</strong> start from a clean scene.</p>
+            <pre tabindex="0" aria-label="Project folder"><code>MyGame/
+  MyGame.quarkproj    <span class="text">project file</span>
+  scene.json          <span class="text">main scene</span>
+  resources/          <span class="text">models, textures, sounds, scripts</span></code></pre>
+        </li>
+        <li>
+            <h2>Press Play</h2>
+            <p>Open the platformer and press <strong>Play</strong> above the scene. Move with A and D, jump with Space. Then select <strong>Player</strong> in the Hierarchy, change its speed in the Inspector and play again.</p>
+        </li>
+        <li>
+            <h2>Write a script</h2>
+            <p>Right-click a folder in Assets and choose <strong>New Script</strong>. Add a <strong>Script</strong> component to an object and select your class. This one turns the object:</p>
+            <pre tabindex="0" aria-label="Rotator.cpp"><code><span class="word">#include</span> <span class="text">"Rotator.hpp"</span>
 
-    <h3>3. Creating a Project</h3>
-    <p>After launching <code>QuarkEngine.exe</code>, select “New Project”. The engine will generate a basic folder structure:</p>
+<span class="word">void</span> <span class="type">Rotator</span>::OnUpdate(<span class="word">float</span> deltaTime)
+{
+    <span class="type">SScriptTransform</span> transform = m_Entity-&gt;GetTransform();
+    transform.rotation.y += m_Speed * deltaTime;
+}
 
-    <pre><code>/MyProject
-  /resources       <span class="sh-comment"> // Textures, models, sounds</span>
-  scene.json       <span class="sh-comment"> // Saved scene</span>
-  project.quarkproj <span class="sh-comment">// Configuration file</span></code></pre>
-
-    <div class="docs-note">
-        <strong>Tip:</strong> If you plan to write plugins in C++, check the <a href="https://quark-engine.gitbook.io/quark-engine-docs/" style="color: inherit; text-decoration: underline;">API Documentation</a> to learn how to interact with scene objects.
-    </div>
-
-    <div class="buttons" style="margin-top: 48px;">
-        <a href="https://quark-engine.gitbook.io/quark-engine-docs/" class="btn">Go to API</a>
-        <a href="index.html" class="btn" style="background: none;">Back to Home</a>
-    </div>
+REGISTER_SCRIPT(<span class="type">Rotator</span>)</code></pre>
+            <p>The header and everything else scripts can do are in the <a href="https://quark-engine.gitbook.io/quark-engine-docs/">documentation</a>.</p>
+        </li>
+    </ol>
+</section>
 </main>
-
+<footer class="dark">
+    <div class="wrap">
+        <span>© 2026 valme Pty Ltd. Quark Engine is released under the <a href="https://github.com/Quark-Engine/QuarkEngine/blob/main/LICENSE">MIT License</a>.</span>
+        <nav>
+            <a href="https://quark-engine.gitbook.io/quark-engine-docs/">Documentation</a>
+            <a href="https://github.com/Quark-Engine/QuarkEngine/releases">All releases</a>
+            <a href="https://github.com/Quark-Engine/QuarkEngine/issues">Report a bug</a>
+        </nav>
+    </div>
+</footer>
 </body>
 </html>

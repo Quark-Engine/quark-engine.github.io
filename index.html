@@ -2,66 +2,130 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quark Engine</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<meta name="description" content="A free, open source engine for 2D and 3D games in C++ with a full editor.">
+<meta property="og:title" content="Quark Engine">
+<meta property="og:description" content="A free, open source engine for 2D and 3D games in C++ with a full editor.">
+<meta property="og:image" content="https://quark-engine.github.io/images/editor.png">
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
-
 </head>
-
 <body>
-
-<div class="background-cubes">
-    <div class="cube" style="left:10%;animation-delay:0s"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:30%;animation-delay:5s"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:60%;animation-delay:10s"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:80%;animation-delay:15s"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:5%;animation-delay:2s;--sz:30px"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:20%;animation-delay:7s;--sz:50px;opacity:0.1"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:45%;animation-delay:3s;--sz:35px"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:55%;animation-delay:12s;--sz:25px"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:70%;animation-delay:8s;--sz:45px;opacity:0.15"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:90%;animation-delay:18s;--sz:30px"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:15%;animation-delay:14s;--sz:40px"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-    <div class="cube" style="left:85%;animation-delay:4s;--sz:20px"><div></div><div></div><div></div><div></div><div></div><div></div></div>
-</div>
-
-<nav>
-    <div class="logo-wrap">
-        <div class="logo">QUARK</div>
+<header class="sky">
+    <div class="wrap">
+        <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="30" height="30">Quark Engine</a>
+        <nav>
+            <a href="get-started.html">Get started</a>
+            <a href="https://quark-engine.gitbook.io/quark-engine-docs/">Documentation</a>
+            <a href="index.html#builds">Download</a>
+            <a href="https://github.com/Quark-Engine/QuarkEngine">GitHub</a>
+        </nav>
     </div>
-
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="https://quark-engine.gitbook.io/quark-engine-docs/" target="_blank">Documentation</a></li>
-        <li><a href="https://github.com/Quark-Engine/QuarkEngine/actions" target="_blank">Download</a></li>
-        <li><a href="https://github.com/Quark-Engine/QuarkEngine" target="_blank">GitHub</a></li>
-    </ul>
-</nav>
-
+</header>
+<main>
 <section class="hero">
-    <div class="title">
-        <h1>Quark Engine</h1>
-        <p>A modern 3D engine with a scene editor, component system, and full customization freedom.</p>
-
-        <div class="buttons">
-            <a href="get-started.html" class="btn">Get Started</a>
-            <a href="https://quark-engine.gitbook.io/quark-engine-docs/" class="btn">Documentation</a>
+    <div class="wrap">
+        <h1>Make 2D and 3D games in&nbsp;C++</h1>
+        <p class="lead">Quark Engine is a free, open source game engine. Build scenes in the editor, write the game in C++, press Play.</p>
+        <div class="actions">
+            <a class="btn primary" id="download" href="#builds">Download</a>
+            <a class="btn" href="get-started.html">Get started</a>
         </div>
-    </div>
-
-    <div class="engine-preview">
-        <img src="engine_screen.png" alt="Engine Screenshot">
-        <p class="preview-credits">
-            Scene models: <a href="https://sketchfab.com/3d-models/psx-old-house-674a2b868708477a8d67bbb39146925b" target="_blank" rel="noopener">"PSX Old House"</a>
-            by <a href="https://sketchfab.com/iishazlyii" target="_blank" rel="noopener">IIShazlyII</a>,
-            <a href="https://sketchfab.com/3d-models/low-poly-psx-street-lamp-81a8d1861bbd4cef8ab1aed2986bf873" target="_blank" rel="noopener">"Low Poly Psx Street lamp"</a>
-            by <a href="https://sketchfab.com/SaukrDev" target="_blank" rel="noopener">SaukrDev</a>,
-            licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.
-        </p>
+        <p class="note" id="version">For Windows, Linux and macOS.</p>
+        <img src="images/editor.png" width="1920" height="1017" alt="The Quark Engine editor with the 2D platformer sample: hierarchy, game view, assets and inspector">
     </div>
 </section>
 
+<section class="band">
+    <div class="wrap">
+        <h2>One editor for 2D and 3D</h2>
+        <div class="pair">
+            <div>
+                <img src="images/scene-3d.jpg" width="1146" height="568" loading="lazy" alt="A 3D scene with houses and street lamps in the scene view">
+                <h3>3D scenes</h3>
+                <p>Import glTF, FBX and OBJ models. Light the scene with shadows, fog, bloom and other post-processing effects.</p>
+                <p class="credits">Models: <a href="https://sketchfab.com/3d-models/psx-old-house-674a2b868708477a8d67bbb39146925b">PSX Old House</a> by IIShazlyII and <a href="https://sketchfab.com/3d-models/low-poly-psx-street-lamp-81a8d1861bbd4cef8ab1aed2986bf873">Low Poly Psx Street lamp</a> by <a href="https://sketchfab.com/SaukrDev">SaukrDev</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+            </div>
+            <div>
+                <img src="images/game-2d.png" width="1146" height="568" loading="lazy" alt="The 2D top-down sample with trees, walls and crates">
+                <h3>2D games</h3>
+                <p>Paint levels with tilemaps and Rule Tiles, slice sprite sheets and use 2D physics. Two sample games are ready to be changed into your own.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="band dark">
+    <div class="wrap">
+        <h2>Animation without extra tools</h2>
+        <p class="lead">Connect clips into a state machine, mix walking and running in a blend tree, and use one animation for characters with different skeletons. Feet stay on steps and slopes with IK.</p>
+        <img class="shot" src="images/animator.png" width="1150" height="307" loading="lazy" alt="The Animator window with the states Idle, Run, Jump and Fall">
+    </div>
+</section>
+
+<section class="band">
+    <div class="wrap split">
+        <div>
+            <h2>Scripts are plain C++</h2>
+            <p class="lead">This is what a coin does in the platformer sample. The editor compiles scripts when you press Play and shows errors in the Console.</p>
+            <p class="lead">On Windows the compiler is included, so there is nothing else to install. Visual Studio Code and CLion get code completion.</p>
+            <div class="actions"><a class="btn" href="https://quark-engine.gitbook.io/quark-engine-docs/">Read the documentation</a></div>
+        </div>
+        <pre tabindex="0" aria-label="Coin.cpp"><code><span class="word">#include</span> <span class="text">"Coin.hpp"</span>
+
+<span class="word">void</span> <span class="type">Coin</span>::OnTriggerEnter2D(<span class="type">CScriptEntity</span>* pOther)
+{
+    <span class="word">if</span> (!pOther || !pOther-&gt;HasTag(<span class="text">"Player"</span>))
+    {
+        <span class="word">return</span>;
+    }
+    <span class="type">EventBus</span>::Emit(<span class="type">SCoinCollected</span>{ m_Value });
+    <span class="type">Scene</span>::Destroy(m_Entity);
+}
+
+REGISTER_SCRIPT(<span class="type">Coin</span>)</code></pre>
+    </div>
+</section>
+
+<section class="wrap included">
+    <h2>Also included</h2>
+    <dl class="facts">
+        <div><dt>Four renderers</dt><dd>Vulkan and OpenGL, plus Direct3D 11 and 12 on Windows. Choose one in the settings.</dd></div>
+        <div><dt>Physics</dt><dd>Rigidbodies, colliders, triggers and raycasts in 2D and 3D.</dd></div>
+        <div><dt>Game UI</dt><dd>Canvas with buttons, input fields, lists and gamepad navigation.</dd></div>
+        <div><dt>Profiler</dt><dd>Time of every frame as a call hierarchy or a timeline.</dd></div>
+        <div><dt>Localization</dt><dd>Texts of the game in several languages. The editor itself has 39.</dd></div>
+        <div><dt>Plugins</dt><dd>Add your own windows and tools to the editor in C++.</dd></div>
+    </dl>
+</section>
+
+<section class="band sky" id="builds">
+    <div class="wrap">
+        <h2>Download Quark Engine</h2>
+        <p class="lead">Unpack the archive and run QuarkEngine. No installation is needed.</p>
+        <div class="builds">
+            <a id="build-Windows" href="https://github.com/Quark-Engine/QuarkEngine/releases">Windows <span>zip</span></a>
+            <a id="build-Linux" href="https://github.com/Quark-Engine/QuarkEngine/releases">Linux <span>zip</span></a>
+            <a id="build-macOS" href="https://github.com/Quark-Engine/QuarkEngine/releases">macOS <span>zip</span></a>
+        </div>
+        <p class="note">Changes and earlier versions are on the <a href="https://github.com/Quark-Engine/QuarkEngine/releases">releases page</a>.</p>
+    </div>
+</section>
+</main>
+<footer class="dark">
+    <div class="wrap">
+        <span>© 2026 valme Pty Ltd. Quark Engine is released under the <a href="https://github.com/Quark-Engine/QuarkEngine/blob/main/LICENSE">MIT License</a>.</span>
+        <nav>
+            <a href="https://quark-engine.gitbook.io/quark-engine-docs/">Documentation</a>
+            <a href="https://github.com/Quark-Engine/QuarkEngine/releases">All releases</a>
+            <a href="https://github.com/Quark-Engine/QuarkEngine/issues">Report a bug</a>
+        </nav>
+    </div>
+</footer>
+<script src="release.js"></script>
 </body>
 </html>
