@@ -41,6 +41,28 @@ unlocked. Besides command output, the console shows the engine and script log.
 | `stats` | FPS, draw calls, triangles, entity count and process memory |
 | `quit` | Closes the game |
 
+### Turning built-in commands off
+
+Players can cheat with commands such as `scene` and `timescale`. To remove the
+built-in commands from builds, clear **Edit > Project Settings > Graphics >
+Built-in Commands**. `help`, `echo`, `clear` and the commands of your scripts
+keep working.
+
+To remove only some of them, use `UnregisterCommand` in a script of the first
+scene. A removed command stays removed until the game is restarted:
+
+```cpp
+void OnStart() override
+{
+    Console::UnregisterCommand("scene");
+    Console::UnregisterCommand("timescale");
+}
+```
+
+`RegisterCommand` with the name of a built-in command replaces it.
+
+### Names and arguments
+
 Names ignore case: `FPS` and `fps` are the same command. Arguments are
 separated by spaces; text in double quotes is one argument, and `\"` is a quote
 inside it.
@@ -70,7 +92,7 @@ void OnStart() override
 | Function | Description |
 |---|---|
 | `RegisterCommand(name, callback, help)` | Adds a command, or replaces one with the same name. `callback` gets the arguments after the name; `help` is the line `help` shows. Returns `false` when the name has spaces, is taken by a variable, or `callback` is empty |
-| `UnregisterCommand(name)` | Removes a command |
+| `UnregisterCommand(name)` | Removes a command, including a built-in one |
 | `Execute(line)` | Runs a line as if it was typed. Returns `false` when no command or variable has that name |
 | `Print(text)` | Writes a line to the console |
 | `IsOpen()` | Whether the console is open; use it to ignore game input while the player types |
