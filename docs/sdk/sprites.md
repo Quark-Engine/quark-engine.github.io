@@ -37,6 +37,7 @@ void Update(float deltaTime) override
 | `SetFlipY`, `GetFlipY` | Mirrors the sprite vertically | `false` |
 | `SetOrderInLayer`, `GetOrderInLayer` | Order inside the sorting layer; higher is on top | `0` |
 | `SetSortingLayer`, `GetSortingLayer` | Sorting layer by name | empty |
+| `SetReceivingLight`, `IsReceivingLight` | Whether [2D lights](lighting-2d.md) change the sprite | `false` |
 
 The defaults are what getters return when the entity has no Sprite Renderer.
 

@@ -95,11 +95,13 @@ in the project and must not be inside a namespace.
 | Timers | After `OnUpdate()`. See [Time and Timers](time.md). |
 | `OnLateUpdate(float deltaTime)` | Once per frame, after every `OnUpdate()` and timer. Suited to cameras. |
 | `OnDestroy()` | At the end of the frame in which the entity was destroyed, when the scene is replaced, or when play mode stops. |
+| `OnSave(CSaveData& data)`, `OnLoad(const CSaveData& data)` | When the game is saved, and after a save was loaded. See [Saving the Game](saving.md). |
 | `OnUIEvent(eventName, actionName)` | When a UI element on the entity raises an event. See [UI](ui-events.md). |
 
 `deltaTime` is the frame time in seconds multiplied by the time scale. The
 unscaled frame time is clamped to 0.1 s, so a long hitch never produces a huge
-step. Disabled scripts receive no callbacks after `OnCreate()`.
+step. Disabled scripts receive no callbacks after `OnCreate()`, except
+`OnSave()` and `OnLoad()`.
 
 ## Properties
 
@@ -152,6 +154,8 @@ Scripts talk to the engine through static classes:
 | `Scene`, `SceneManager` | Entities, prefabs, scene loading, persistent data | [Scenes](scene.md) |
 | `Physics` | Raycasts, overlaps, forces | [Physics](physics.md) |
 | `MaterialAPI`, `LightAPI`, `CameraAPI` | Materials, lights and the camera | [Rendering](rendering.md) |
+| `SaveGame`, `CSaveData` | Saving and loading the whole game | [Saving the Game](saving.md) |
+| `Light2D`, `ShadowCaster2D` | Lights and shadows in 2D | [2D Lighting](lighting-2d.md) |
 | `UI` | UI elements | [UI](ui-events.md) |
 | `CSignal`, `EventBus` | Events between scripts | [Signals and Events](signals.md) |
 | `Tween` | Smooth changes over time | [Tweens](tweens.md) |

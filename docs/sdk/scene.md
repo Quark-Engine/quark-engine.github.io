@@ -173,6 +173,6 @@ const int score = SceneManager::GetInt("Score", 0);
 | `DeleteAllKeys()` | Removes everything |
 
 The data lives in memory for the current play session: it survives
-`LoadScene`, is cleared when play mode starts or stops, and is not written to
-disk. Each type has its own store, so the same key can hold a string and an int
+`LoadScene`, is cleared when play mode starts or stops, and is written to disk
+only as a part of a [save](saving.md). Each type has its own store, so the same key can hold a string and an int
 at the same time.

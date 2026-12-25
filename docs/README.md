@@ -23,6 +23,7 @@ A modern 3D engine with a scene editor, component system, and full customization
 - [Input](sdk/input.md) — Keyboard, mouse, gamepads, and input actions
 - [Time and Timers](sdk/time.md) — Frame time, time scale, and delayed calls
 - [Scenes](sdk/scene.md) — Spawning, destroying, scene loading, and persistent data
+- [Saving the Game](sdk/saving.md) — Save slots, values of scripts and loading
 - [Physics](sdk/physics.md) — Raycasts, overlaps, rigidbodies, and collision callbacks
 - [Rendering](sdk/rendering.md) — Materials, lights, and the camera
 - [UI](sdk/ui-events.md) — UI elements, input fields, dropdowns, and their callbacks
@@ -34,6 +35,7 @@ A modern 3D engine with a scene editor, component system, and full customization
 - [Debug and Utilities](sdk/debug.md) — Logging, debug shapes, text in the world, profiler samples, and script errors
 - [Dear ImGui](sdk/imgui.md) — Debug windows drawn by scripts
 - [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets, and the 2D draw order
+- [2D Lighting](sdk/lighting-2d.md) — Lights and shadows of a 2D scene
 - [Particles](sdk/particles.md) — Playing effects and changing color, size, and speed over lifetime
 - [Tilemaps](sdk/tilemaps.md) — Painting, rotating, flipping, and animating tiles from scripts
 - [Pathfinding](sdk/pathfinding.md) — Shortest paths over a Tilemap or a grid
@@ -48,6 +50,7 @@ A modern 3D engine with a scene editor, component system, and full customization
 - [Inspector](editor/inspector.md) — Copying, pasting, and resetting components
 - [Assets](editor/assets.md) — Searching, previews, moving and renaming, finding where assets are used
 - [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles, and animated tiles
+- [2D Lighting](editor/lighting-2d.md) — Global, point, and spot lights, and shadows of sprites and tiles
 - [UI Controls](editor/ui.md) — Input fields, dropdowns, and gamepad navigation
 - [Localization](editor/localization.md) — Texts of the game in several languages
 - [Particles](editor/particles.md) — Preview without Play and curves over lifetime

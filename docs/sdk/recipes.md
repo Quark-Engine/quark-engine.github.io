@@ -200,32 +200,55 @@ private:
 };
 ```
 
-## Saving the game
+## Checkpoint
 
-`PlayerPrefs` keeps values on disk between runs:
+A trigger saves the game when the player enters it. The script of the player
+loads the last checkpoint after a death:
 
 ```cpp
-void Save()
+class CCheckpoint : public IScript
 {
-    const Vec3 position = m_Entity->GetWorldPosition();
-    PlayerPrefs::SetString("Level", SceneManager::GetActiveScenePath());
-    PlayerPrefs::SetInt("Coins", m_Coins);
-    PlayerPrefs::SetFloat("X", position.x);
-    PlayerPrefs::SetFloat("Y", position.y);
-    PlayerPrefs::SetFloat("Z", position.z);
-    PlayerPrefs::Save();
-}
+public:
+    bool m_Used = false;
 
-void Load()
-{
-    if (!PlayerPrefs::HasKey("Level"))
+    QUARK_PROPERTIES(QUARK_FIELD(m_Used))
+
+    void OnTriggerEnter(CScriptEntity* pOther) override
     {
-        return;
+        if (!m_Used && pOther->HasTag("Player"))
+        {
+            m_Used = true;
+            SaveGame::Save("checkpoint", SceneManager::GetActiveSceneName());
+        }
     }
-    m_Coins = PlayerPrefs::GetInt("Coins", 0);
-    SScriptTransform transform = m_Entity->GetTransform();
-    transform.position = { PlayerPrefs::GetFloat("X", 0.0f), PlayerPrefs::GetFloat("Y", 0.0f),
-                           PlayerPrefs::GetFloat("Z", 0.0f) };
+};
+```
+
+```cpp
+void Die()
+{
+    if (!SaveGame::Load("checkpoint"))
+    {
+        SceneManager::ReloadScene();
+    }
+}
+```
+
+See [Saving the Game](saving.md) for save slots and values of your own.
+
+## Best score
+
+`PlayerPrefs` keeps single values on disk between runs. They do not depend on
+saves of the game:
+
+```cpp
+void OnLevelEnd()
+{
+    if (m_Score > PlayerPrefs::GetInt("BestScore", 0))
+    {
+        PlayerPrefs::SetInt("BestScore", m_Score);
+        PlayerPrefs::Save();
+    }
 }
 ```
 

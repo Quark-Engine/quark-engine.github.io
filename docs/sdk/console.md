@@ -31,6 +31,9 @@ unlocked. Besides command output, the console shows the engine and script log.
 | `fps` | Frames per second and frame time |
 | `scene` | Name and path of the active scene |
 | `scene <name or path>` | Loads a scene |
+| `save <slot>` | [Saves the game](saving.md) |
+| `load` | Lists the saves |
+| `load <slot>` | Loads a save |
 | `timescale` | Prints the time scale |
 | `timescale <x>` | Sets the time scale: `0` stops time, `1` is normal |
 | `vsync` | Prints whether vertical sync is on |

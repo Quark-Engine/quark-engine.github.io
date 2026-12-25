@@ -21,7 +21,7 @@ The tween starts at the end of the statement.
 | `RotateBy(degrees, seconds)` | Turns by an angle; `360` is a full turn |
 | `Scale(scale, seconds)` | Scales to a `Vec3` or to one number |
 | `Fade(alpha, seconds)` | Fades to an opacity from `0` to `1`: UI elements, sprites and materials |
-| `Tint(color, seconds)` | Changes the color of a UI element, sprite or material |
+| `Tint(color, seconds)` | Changes the color of a UI element, sprite, 2D light or material |
 | `Value(from, to, seconds, callback)` | Calls `callback(value)` every frame; animates anything |
 | `Wait(seconds)` | Pause |
 | `Call(callback)` | Calls a function |

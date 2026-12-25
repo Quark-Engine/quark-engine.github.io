@@ -12,6 +12,7 @@
   * [Input](sdk/input.md) — Keyboard, mouse, gamepads and input actions
   * [Time and Timers](sdk/time.md) — Frame time, time scale and delayed calls
   * [Scenes](sdk/scene.md) — Find, spawn and destroy entities, load scenes, persistent data
+  * [Saving the Game](sdk/saving.md) — Save slots, values of scripts and loading
   * [Physics](sdk/physics.md) — Raycasts, overlaps, rigidbodies and collision callbacks
   * [Rendering](sdk/rendering.md) — Materials, lights, the camera, post-processing and fog
   * [UI](sdk/ui-events.md) — UI elements, input fields, dropdowns and UI callbacks
@@ -23,6 +24,7 @@
   * [Debug and Utilities](sdk/debug.md) — Logging, debug shapes, text in the world, profiler samples and script errors
   * [Dear ImGui](sdk/imgui.md) — Debug windows in the game
   * [Sprites](sdk/sprites.md) — Sprite Renderer, sliced sheets and 2D draw order
+  * [2D Lighting](sdk/lighting-2d.md) — Lights and shadows of a 2D scene
   * [Particles](sdk/particles.md) — Play effects, change color, size and speed over lifetime
   * [Tilemaps](sdk/tilemaps.md) — Paint, rotate, flip and animate tiles
   * [Pathfinding](sdk/pathfinding.md) — Shortest paths over a Tilemap or a grid
@@ -35,6 +37,7 @@
   * [Inspector](editor/inspector.md) — Copy, paste and reset components
   * [Assets](editor/assets.md) — Search, previews, moving and renaming
   * [Tilemaps](editor/tilemaps.md) — Tile palette, brush keys, Rule Tiles and animated tiles
+  * [2D Lighting](editor/lighting-2d.md) — Global, point and spot lights, shadows of sprites and tiles
   * [UI Controls](editor/ui.md) — Input fields, dropdowns and gamepad navigation
   * [Localization](editor/localization.md) — Texts of the game in several languages
   * [Particles](editor/particles.md) — Preview without Play and curves over lifetime
