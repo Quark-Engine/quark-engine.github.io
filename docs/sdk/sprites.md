@@ -19,7 +19,7 @@ Images sliced in the Assets panel hold several sprites, counted from the top
 left. Step through them for a frame animation:
 
 ```cpp
-void Update(float deltaTime) override
+void OnUpdate(float deltaTime) override
 {
     m_Time += deltaTime;
     const int count = SpriteRenderer::GetSpriteCount(m_Entity);
@@ -33,8 +33,8 @@ void Update(float deltaTime) override
 | `SetSpriteIndex`, `GetSpriteIndex` | Sprite in a sliced image | `0` |
 | `GetSpriteCount` | Number of sprites in the image | `0` |
 | `SetColor`, `GetColor` | Tint; alpha makes the sprite transparent | `WHITE` |
-| `SetFlipX`, `GetFlipX` | Mirrors the sprite horizontally; colliders are not affected | `false` |
-| `SetFlipY`, `GetFlipY` | Mirrors the sprite vertically | `false` |
+| `SetFlippedX`, `IsFlippedX` | Mirrors the sprite horizontally; colliders are not affected | `false` |
+| `SetFlippedY`, `IsFlippedY` | Mirrors the sprite vertically | `false` |
 | `SetOrderInLayer`, `GetOrderInLayer` | Order inside the sorting layer; higher is on top | `0` |
 | `SetSortingLayer`, `GetSortingLayer` | Sorting layer by name | empty |
 | `SetReceivingLight`, `IsReceivingLight` | Whether [2D lights](lighting-2d.md) change the sprite | `false` |
