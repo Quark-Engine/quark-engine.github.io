@@ -6,6 +6,12 @@ one when the scene has none.
 UI reacts to the mouse, the keyboard and the gamepad in Play mode and in the
 built game. In edit mode the Game view only shows it.
 
+The **Target Display** of a Canvas chooses the display it is drawn on. The
+[Game view](game-view.md) shows one display at a time, the built game shows
+Display 1.
+
+![Input Field and an open Dropdown](../images/ui-controls.png)
+
 ## Input Field
 
 A field for text typed by the player.

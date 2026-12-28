@@ -29,6 +29,8 @@ Pick a sprite in the **Tile Palette**, then a tool:
 
 Press Esc in the Scene view to stop painting. A stroke is one undo step.
 
+![Tile Palette in the Inspector and a level in the Scene view](../images/tilemap-palette.png)
+
 ## Rotating and flipping tiles
 
 **Rot L**, **Rot R**, **Flip X** and **Flip Y** under the palette turn and

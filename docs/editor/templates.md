@@ -4,9 +4,11 @@ A template is a ready project that the hub copies into a new folder. Press
 **+ Create Project** in the hub, pick a template on the left, enter a name and
 press **Create**.
 
+![Create Project window](../images/create-project.png)
+
 | Template | What is inside |
 |---|---|
-| **Empty 3D** | A scene for 3D: a camera, a light and a cube |
+| **Empty 3D** | A scene for 3D: a camera, a directional light and a cube |
 | **Empty 2D** | A scene for 2D: an orthographic camera |
 | **2D Platformer** | A side view level with a jumping character, coins, a coin counter and parallax |
 | **2D Top-Down** | A map with a walking character, walls, trees and crates that can be pushed |

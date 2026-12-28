@@ -15,6 +15,8 @@ right-click the header.
 An item is gray when it cannot be used on this component. `Ctrl` + `Z` undoes
 Reset and both kinds of paste.
 
+![Menu of a component](../images/inspector-component-menu.png)
+
 ## Copy values to another entity
 
 1. Open the menu of the component and choose **Copy Component**.

@@ -116,6 +116,8 @@ same weights as the poses. A script can change it, see
 The top row has **Preview**, the playback buttons, the **Record** button, the current frame
 and the list of clips. Properties are on the left, keys are on the right.
 
+![Animation window](../images/animation-window.png)
+
 | Action | How |
 |---|---|
 | Add a property | **Add Property** |
@@ -179,6 +181,8 @@ looped clip starts, from `0` to `1`).
 The window shows the controller of the selected entity, or of a controller file
 you double-click.
 
+![Animator window](../images/animator-window.png)
+
 - The orange state is the default one; it plays first.
 - **Entry** leads to the default state.
 - Transitions from **Any State** can happen in any state.
@@ -223,6 +227,10 @@ and running as `Speed` grows.
 5. Drag the red line or the slider to see the weights of the clips. During Play
    they show the values of the selected character.
 
+![Blend tree in the Inspector](../images/blend-tree-inspector.png)
+
+![Weights of a blend tree in the Animator window](../images/blend-tree.png)
+
 | Blend Type | Use |
 |---|---|
 | **1D** | One parameter: speed, slope, turn |
@@ -243,6 +251,8 @@ of each clip.
 
 A sub-state machine keeps several states in one node, for example all attacks. It
 has its own Entry, Any State and Exit.
+
+![The Actions node is a sub-state machine](../images/animator-sub-state.png)
 
 - A transition to the machine starts from its Entry: the first Entry transition
   whose conditions are true, or the default state.

@@ -10,6 +10,8 @@ languages. Each row is a key, each column is a language.
 Right-click a key to copy or delete it. Right-click the header of a language to
 delete the language.
 
+![Localization window](../images/localization.png)
+
 ## Text components
 
 Choose a key in the **Localization Key** field of a Text component. The

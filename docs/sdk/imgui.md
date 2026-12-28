@@ -31,6 +31,8 @@ public:
 
 There is nothing to install or enable: the header ships with the engine.
 
+![ImGui window in the Game view](../images/imgui-window.png)
+
 ## When to draw
 
 `OnImGui()` runs once per frame, also while the game is paused. The ImGui frame

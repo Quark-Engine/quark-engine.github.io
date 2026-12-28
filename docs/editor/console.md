@@ -3,6 +3,8 @@
 The Console window shows messages from the engine and from scripts. Open it
 with **Layout > Console**.
 
+![Console with a selected error](../images/console.png)
+
 ## Toolbar
 
 | Control | Description |

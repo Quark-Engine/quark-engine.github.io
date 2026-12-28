@@ -2,10 +2,12 @@
 
 A modern 3D engine with a scene editor, component system, and full customization freedom.
 
+![The editor](images/editor.png)
+
 ## Links
 
 - [GitHub](https://github.com/Quark-Engine/QuarkEngine)
-- [Download build](https://github.com/Quark-Engine/QuarkEngine/actions)
+- [Download](https://github.com/Quark-Engine/QuarkEngine/releases)
 
 ## Contents
 
@@ -46,6 +48,7 @@ A modern 3D engine with a scene editor, component system, and full customization
 ## Editor
 
 - [Project Templates](editor/templates.md) — Sample projects and how to add your own templates
+- [Game View](editor/game-view.md) — Displays, size and scale, statistics, and gizmos
 - [Hierarchy](editor/hierarchy.md) — Searching by name, tag, and component
 - [Inspector](editor/inspector.md) — Copying, pasting, and resetting components
 - [Assets](editor/assets.md) — Searching, previews, moving and renaming, finding where assets are used

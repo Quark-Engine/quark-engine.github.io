@@ -33,6 +33,7 @@
   * [Recipes](sdk/recipes.md) — Ready scripts for common tasks
 * [Editor](editor/tilemaps.md)
   * [Project Templates](editor/templates.md) — Sample projects and your own templates
+  * [Game View](editor/game-view.md) — Displays, size and scale, statistics and gizmos
   * [Hierarchy](editor/hierarchy.md) — Search by name, tag and component
   * [Inspector](editor/inspector.md) — Copy, paste and reset components
   * [Assets](editor/assets.md) — Search, previews, moving and renaming

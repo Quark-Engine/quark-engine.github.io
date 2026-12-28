@@ -4,6 +4,8 @@ The Profiler shows where the time of a frame goes. Open it with
 **Layout > Profiler**. It records while the window is open and **Record** is on,
 in Play mode and in edit mode, and keeps the last 300 frames.
 
+![Profiler window](../images/profiler.png)
+
 ## Find a slow frame
 
 1. Press Play and let the game run until it slows down.

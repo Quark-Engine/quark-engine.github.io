@@ -42,10 +42,33 @@ LightAPI::SetIntensity(m_Entity, 3.0f);
 
 The defaults are what getters return when the entity has no light.
 
+Directional and spot lights shine along the forward direction of the entity.
+Rotate the entity to change it:
+
+```cpp
+void OnUpdate(float deltaTime) override
+{
+    SScriptTransform transform = m_Entity->GetTransform();
+    transform.rotation.y += 10.0f * deltaTime;
+}
+```
+
+`transform.LookAt(target)` aims the light at a point.
+
+The position of a directional light does not matter. When a light is selected,
+the Scene view shows rays for a directional light, a cone for a spot light and
+the range of a point light.
+
+![A directional and a spot light with the same rotation](../images/lights.png)
+
+Versions up to 1.0.9 used a **Target** point instead. Older scenes and prefabs
+are converted when they are opened, and the light keeps its direction.
+
 ## Camera
 
-The main camera is the first entity in the scene with an enabled camera
-component.
+The main camera is the first enabled camera on the lowest **Target Display**. The
+built game shows Display 1; other displays can be chosen in the
+[Game view](../editor/game-view.md).
 
 | Function | Description |
 |---|---|
@@ -111,6 +134,8 @@ OpenGL, Vulkan, Direct3D 11 and Direct3D 12. The Scene view is not changed.
 The default values change nothing, and a camera without effects costs no extra
 pass.
 
+![Without effects, and with a warm Temperature, higher Contrast and Vignette](../images/post-processing.png)
+
 A script reads the settings, changes them and sets them back. This one turns
 the image gray and darkens the corners when the player is hurt:
 
@@ -138,6 +163,8 @@ Things to know:
   settings for that.
 
 ## Fog
+
+![Without fog and with fog](../images/fog.png)
 
 Fog blends distant objects into one color. It belongs to the scene, so every
 scene file has its own fog. Open **Layout > Lighting** and turn on **Fog** in

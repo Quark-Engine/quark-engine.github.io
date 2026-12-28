@@ -23,6 +23,8 @@ moment of the effect. Pause on a frame you want to tune, then edit the curves.
 
 The preview changes nothing in the scene and stops when you press Play.
 
+![Preview of a fire in the Scene view](../images/particles.png)
+
 ## Change over lifetime
 
 These modules change a particle from its birth to its death:

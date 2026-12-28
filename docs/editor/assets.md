@@ -29,6 +29,8 @@ in the list view. The **View** button switches between the two. Pictures appear
 one after another, so a folder with many models opens without waiting for all of
 them. A model that cannot be loaded keeps the cube icon.
 
+![Materials in the grid view](../images/assets-previews.png)
+
 ## Move and rename
 
 Rename an asset with **F2** or from its right-click menu. Move it by dragging it

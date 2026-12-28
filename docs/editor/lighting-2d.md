@@ -3,6 +3,8 @@
 **Light 2D** components light sprites and Tilemaps: a torch in a cave, a
 flashlight, a night with moonlight. Scenes without a Light 2D look as before.
 
+![A night scene with a global light, two point lights and shadows](../images/lighting-2d.png)
+
 ## The first light
 
 1. Choose **Create > 2D Object > Light 2D > Global** in the Hierarchy. This is

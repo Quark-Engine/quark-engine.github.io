@@ -22,6 +22,8 @@ for. Parents of the found entities stay in the list in gray.
 
 ## Choose a component from the list
 
+![List of components in the Hierarchy](../images/hierarchy-filter.png)
+
 The arrow next to the field lists the components and scripts used in the scene,
 with the number of entities that have them. Choosing one adds it to the search;
 **All** removes it. The rest of the search stays as it was.

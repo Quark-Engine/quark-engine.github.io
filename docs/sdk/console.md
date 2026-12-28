@@ -20,6 +20,8 @@ builds.
 While the console is open the game does not update and the mouse cursor is
 unlocked. Besides command output, the console shows the engine and script log.
 
+![Console in the game](../images/game-console.png)
+
 ## Built-in commands
 
 | Command | Description |
