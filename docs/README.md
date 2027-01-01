@@ -60,6 +60,7 @@ A modern 3D engine with a scene editor, component system, and full customization
 - [Animator](editor/animator.md) — Animation clips, controllers, states, transitions, and layers
 - [Console](editor/console.md) — Log filters, message sources, and script errors
 - [Profiler](editor/profiler.md) — Time of every frame, call hierarchy, and timeline
+- [Building for Android](editor/android.md) — Android tools, APK signing, and Build & Run
 
 ## Engine Internals
 

@@ -1,6 +1,6 @@
 # Input
 
-`Input` reads the keyboard, mouse and gamepads, and the named actions of the
+`Input` reads the keyboard, mouse, touch screen and gamepads, and the named actions of the
 project's input map.
 
 "Down" and "Up" functions describe the current state; "Pressed" and "Released"
@@ -114,3 +114,39 @@ if (Input::IsGamepadAvailable(0))
 Buttons use the Xbox layout names: `A`, `B`, `X`, `Y`, bumpers, triggers,
 D-pad, `Back`, `Start`, `Guide` and the stick presses. Stick axes are in the
 range -1 to 1; the Y axes are negative when the stick is pushed up.
+
+## Touch
+
+```cpp
+for (int i = 0; i < Input::GetTouchCount(); ++i)
+{
+    const STouch touch = Input::GetTouch(i);
+    if (touch.m_Phase == ETouchPhase::BEGAN)
+    {
+        Debug::Log("Finger " + std::to_string(touch.m_FingerId) + " touched the screen");
+    }
+    else if (touch.m_Phase == ETouchPhase::MOVED)
+    {
+        m_Angle += touch.m_DeltaPosition.x * 0.2f;
+    }
+}
+```
+
+Each `STouch` has the finger id, its position, the movement since the last
+frame, the position where the finger first touched, the phase and the pressure.
+Positions are in the same pixels as `Input::GetMousePosition()`.
+
+| Phase | Meaning |
+|-------|---------|
+| `BEGAN` | The finger touched the screen this frame |
+| `MOVED` | The finger moved this frame |
+| `STATIONARY` | The finger stays on the screen without moving |
+| `ENDED` | The finger was lifted this frame |
+| `CANCELED` | The system stopped tracking the finger |
+
+A finger keeps its id while it is on the screen. When it is lifted, the next
+new finger gets the lowest free id.
+
+`Input::IsTouchSupported()` is true on a device with a touch screen. To test
+touch controls without one, turn on **Simulate Touch** in the options of the
+Game view: the left mouse button then acts as finger 0.
